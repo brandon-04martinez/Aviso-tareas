@@ -1,52 +1,52 @@
 {
   "6836@eva.puce.edu.ec/QUI-202602R": {
     "nuevo": true,
-    "24h": false,
+    "24h": true,
     "3h": false
   },
   "6837@eva.puce.edu.ec/QUI-202602R": {
     "nuevo": true,
-    "24h": false,
+    "24h": true,
     "3h": false
   },
   "6840@eva.puce.edu.ec/QUI-202602R": {
     "nuevo": true,
-    "24h": false,
+    "24h": true,
     "3h": false
   },
   "6841@eva.puce.edu.ec/QUI-202602R": {
     "nuevo": true,
-    "24h": false,
+    "24h": true,
     "3h": false
   },
   "6842@eva.puce.edu.ec/QUI-202602R": {
     "nuevo": true,
-    "24h": false,
+    "24h": true,
     "3h": false
   },
   "6843@eva.puce.edu.ec/QUI-202602R": {
     "nuevo": true,
-    "24h": false,
+    "24h": true,
     "3h": false
   },
   "6845@eva.puce.edu.ec/QUI-202602R": {
     "nuevo": true,
-    "24h": false,
+    "24h": true,
     "3h": false
   },
   "6847@eva.puce.edu.ec/QUI-202602R": {
     "nuevo": true,
-    "24h": false,
+    "24h": true,
     "3h": false
   },
   "6848@eva.puce.edu.ec/QUI-202602R": {
     "nuevo": true,
-    "24h": false,
+    "24h": true,
     "3h": false
   },
   "6849@eva.puce.edu.ec/QUI-202602R": {
     "nuevo": true,
-    "24h": false,
+    "24h": true,
     "3h": false
   },
   "6834@eva.puce.edu.ec/QUI-202602R": {
@@ -67,16 +67,6 @@
   "6839@eva.puce.edu.ec/QUI-202602R": {
     "nuevo": true,
     "24h": false,
-    "3h": false
-  },
-  "56650@eva.puce.edu.ec/QUI-202602R": {
-    "nuevo": true,
-    "24h": true,
-    "3h": false
-  },
-  "56651@eva.puce.edu.ec/QUI-202602R": {
-    "nuevo": true,
-    "24h": true,
     "3h": false
   }
 }
