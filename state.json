@@ -68,5 +68,15 @@
     "nuevo": true,
     "24h": false,
     "3h": false
+  },
+  "56924@eva.puce.edu.ec/QUI-202602R": {
+    "nuevo": true,
+    "24h": true,
+    "3h": true
+  },
+  "56925@eva.puce.edu.ec/QUI-202602R": {
+    "nuevo": true,
+    "24h": true,
+    "3h": true
   }
 }
